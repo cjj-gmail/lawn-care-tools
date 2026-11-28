@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-11-29",
   "totalProducts": 23,
   "products": [
     {
@@ -557,7 +557,7 @@
       "analysis": "62.5% w/w amino acids + peptides (19 amino acids)",
       "form": "Liquid concentrate",
       "unit": "L",
-      "qtyRemaining": 0.1196,
+      "qtyRemaining": 1.1196,
       "ratePer100sqm": "150 mL",
       "rateLow": 100,
       "rateHigh": 200,
@@ -574,7 +574,7 @@
         "Buffalo"
       ],
       "compatibilityNotes": "Compatible with GreenXtra + Tracemaxx tank-mix; dilute with water before mixing",
-      "warnings": "ON ORDER 22/11/2026 from Lawn Addicts (1 L). Current stock is below one full main run (210 mL).",
+      "warnings": "Received 1 L 28/11/2026 (Lawn Addicts). One full main run (all zones) uses 210 mL.",
       "notes": "Syngenta amino acid biostimulant. Abiotic stress defence. In every main tank-mix.",
       "reorder": {
         "replacementName": "HiCure",
@@ -726,7 +726,7 @@
       "analysis": "Chlorantraniliprole 200 g/L",
       "form": "Liquid concentrate",
       "unit": "L",
-      "qtyRemaining": 0.079,
+      "qtyRemaining": 0.179,
       "ratePer100sqm": "15 mL",
       "rateLow": 7.5,
       "rateHigh": 15,
@@ -743,7 +743,7 @@
         "Buffalo"
       ],
       "compatibilityNotes": "Compatible with most programs",
-      "warnings": "ON ORDER 22/11/2026 from Lawn Addicts (100 mL). Water in immediately.",
+      "warnings": "Received 100 mL 28/11/2026 (Lawn Addicts). Water in immediately.",
       "pestsControlled": [
         "African Black Beetle",
         "Argentinian Scarab",
@@ -850,7 +850,7 @@
       "analysis": "P 13% (as phosphoric acid), K 25%, amino acids 11.5% (w/v)",
       "form": "Liquid concentrate",
       "unit": "L",
-      "qtyRemaining": 0,
+      "qtyRemaining": 2.5,
       "ratePer100sqm": "100-200 mL (min 5 L water per 100m2)",
       "rateLow": 100,
       "rateHigh": 200,
@@ -867,7 +867,7 @@
         "Buffalo"
       ],
       "compatibilityNotes": "Compatible with Activ8EXTRA + Seaweed Secrets + Stimulizer. Different mode of action to Heritage Maxx -- complementary.",
-      "warnings": "ON ORDER 22/11/2026 from Lawn Addicts (2.5 L). Avoid mowing for 24 hours after application.",
+      "warnings": "Received 2.5 L 28/11/2026 (Lawn Addicts). Avoid mowing for 24 hours after application.",
       "notes": "Label rate 100-200 mL/100m2 (upper end when vigour is low from stress) - checked 22/11/2026; the old '20 mL' figure in the brief was a typo. Foliar spray or soil drench. Disease resistance / stress support, not a fungicide. Different mode of action to Heritage Maxx, Tombstone Duo and Rapide Aqua.",
       "reorder": {
         "replacementName": "Phosfighter",
@@ -887,7 +887,7 @@
       "analysis": "Iprodione 500 g/L",
       "form": "Liquid concentrate (SC)",
       "unit": "L",
-      "qtyRemaining": 0,
+      "qtyRemaining": 1.0,
       "ratePer100sqm": "45-90 mL in 10-150 L water",
       "rateLow": 45,
       "rateHigh": 90,
@@ -904,7 +904,7 @@
         "Buffalo"
       ],
       "compatibilityNotes": "Group 2 - rotation partner for Heritage Maxx (11) and Tombstone Duo (3+11). Unstable at pH 7 or higher: mix fresh and spray same day.",
-      "warnings": "ON ORDER 22/11/2026 from Lawn Addicts (1 L). Keep off until spray has dried. Low-nutrition turf may yellow slightly - nitrogen corrects it.",
+      "warnings": "Received 1 L 28/11/2026 (Lawn Addicts). Keep off until spray has dried. Low-nutrition turf may yellow slightly - nitrogen corrects it.",
       "diseasesControlled": [
         "Dollar Spot",
         "Brown Patch",
