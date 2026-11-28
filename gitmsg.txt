@@ -1,7 +1,9 @@
-Log 22/11 morning watering (front + back) and 25/10 back water-in
+Receive 28/11 Lawn Addicts order; activate Phosfighter in program
 
-- watering.json: 22/11 front zones 80 min / ~720 L (~10 mm), back 75 min / ~675 L (~10 mm);
-  25/10 back 30 min / ~270 L (~4 mm) water-in after bio run (retrospective)
+- inventory.json: HiCure +1 L, Phosfighter +2.5 L, Rapide Aqua 500SC +1 L,
+  Acelepryn +100 mL; "on order" warnings cleared
+- program.json: 9 monthly Wk3 Phosfighter tasks activated (no longer conditional),
+  rate set to 150 mL/100m2 (label 100-200) with quantities recalculated per zone
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_013XhvoDPo97CdDLUNeSCwTd

@@ -22,7 +22,7 @@
                                "Couch strips always follow Kikuyu tasks unless explicitly noted",
                                "Zoysia (front) receives TX10 only for granular — not Maintain — through most of year (lower N)",
                                "Seaweed Secrets (productId 7) added to every Wk3 Pass 2 bio run -- 100mL/100sqm -- using up existing 4L stock",
-                               "Phosfighter (productId 22) placeholder added to Wk3 in 9 months -- NOT YET IN STOCK -- activate once purchased from Lawn Addicts"
+                               "Phosfighter (productId 22) in Wk3 of 9 months -- ACTIVATED 29/11/2026 (2.5 L received) at 150mL/100sqm"
                            ]
              },
     "zones":  [
@@ -398,19 +398,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -423,12 +423,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "jan-w3-phosfighter"
                                                        },
                                                        {
@@ -1544,19 +1541,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -1569,12 +1566,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "may-w3-phosfighter"
                                                        }
                                                    ]
@@ -1787,19 +1781,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -1812,12 +1806,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "jun-w3-phosfighter"
                                                        }
                                                    ]
@@ -2017,19 +2008,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -2042,12 +2033,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "jul-w3-phosfighter"
                                                        },
                                                        {
@@ -2341,19 +2329,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -2366,12 +2354,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "aug-w3-phosfighter"
                                                        }
                                                    ]
@@ -2765,19 +2750,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -2790,12 +2775,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "sep-w3-phosfighter"
                                                        }
                                                    ]
@@ -3102,19 +3084,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -3127,12 +3109,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "oct-w3-phosfighter"
                                                        }
                                                    ]
@@ -3418,19 +3397,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -3443,12 +3422,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "nov-w3-phosfighter"
                                                        },
                                                        {
@@ -3801,19 +3777,19 @@
                                                        },
                                                        {
                                                            "taskType":  "biostimulant",
-                                                           "label":  "Phosfighter -- disease resistance / SAR (NOT YET IN STOCK)",
+                                                           "label":  "Phosfighter -- disease resistance / stress support",
                                                            "products":  [
                                                                             {
                                                                                 "productId":  22,
                                                                                 "name":  "Phosfighter",
-                                                                                "ratePer100sqm":  200,
+                                                                                "ratePer100sqm":  150,
                                                                                 "rateUnit":  "mL",
-                                                                                "note":  "200mL/100sqm per LA reference program. Apply to all zones.",
+                                                                                "note":  "150mL/100sqm standard (label 100-200mL; use 200 under stress). Min 5L water/100sqm. Apply to all zones. Avoid mowing for 24h after.",
                                                                                 "quantities":  {
-                                                                                                   "back":  136.4,
-                                                                                                   "front":  70.0,
-                                                                                                   "strip1":  41.6,
-                                                                                                   "strip2":  32.3
+                                                                                                   "back":  102.3,
+                                                                                                   "front":  52.5,
+                                                                                                   "strip1":  31.2,
+                                                                                                   "strip2":  24.2
                                                                                                }
                                                                             }
                                                                         ],
@@ -3826,12 +3802,9 @@
                                                                          "strip1",
                                                                          "strip2"
                                                                      ],
-                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer once in stock. Complementary to Heritage Maxx -- different mode of action.",
-                                                           "cautions":  [
-                                                                            "purchase-required"
-                                                                        ],
-                                                           "conditional":  true,
-                                                           "condition":  "NOT YET IN STOCK -- activate once Phosfighter purchased from Lawn Addicts",
+                                                           "notes":  "Phosphite SAR trigger. Mix into Pass 2 tank-mix with Activ8EXTRA + Seaweed Secrets + Stimulizer. Complementary to Heritage Maxx -- different mode of action.",
+                                                           "cautions":  [],
+                                                           "conditional":  false,
                                                            "id":  "dec-w3-phosfighter"
                                                        },
                                                        {
