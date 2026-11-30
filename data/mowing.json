@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "id": "mow_1796001300000",
+      "date": "30/11/2026",
+      "dateISO": "2026-11-30",
+      "zone": "strip2",
+      "zoneName": "Front Left Strip",
+      "grass": "Couch",
+      "mower": "Ozito PXC",
+      "heightMm": 32,
+      "notes": "Raised from 24mm after ~8 days' growth (missed weekly mow - weather). User likes the look at 32mm; considering keeping it there."
+    },
+    {
       "id": "mow_1795336200001",
       "date": "22/11/2026",
       "dateISO": "2026-11-22",
