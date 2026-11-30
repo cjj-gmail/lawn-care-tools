@@ -1,9 +1,4 @@
-Receive 28/11 Lawn Addicts order; activate Phosfighter in program
-
-- inventory.json: HiCure +1 L, Phosfighter +2.5 L, Rapide Aqua 500SC +1 L,
-  Acelepryn +100 mL; "on order" warnings cleared
-- program.json: 9 monthly Wk3 Phosfighter tasks activated (no longer conditional),
-  rate set to 150 mL/100m2 (label 100-200) with quantities recalculated per zone
+Log 30/11 Front Left Strip mow (Ozito, 32mm)
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_013XhvoDPo97CdDLUNeSCwTd
