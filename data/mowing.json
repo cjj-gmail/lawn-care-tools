@@ -1,6 +1,72 @@
 {
   "entries": [
     {
+      "id": "mow_1796020800000",
+      "date": "30/11/2026",
+      "dateISO": "2026-11-30",
+      "zone": "back",
+      "zoneName": "Back Lawn",
+      "grass": "Kikuyu",
+      "mower": "Honda HRN216",
+      "heightMm": 39,
+      "notes": "3-pass cut, pass 3: Honda setting 2 clean-up (clippings/debris, lifts laid-over runners)."
+    },
+    {
+      "id": "mow_1796019600000",
+      "date": "30/11/2026",
+      "dateISO": "2026-11-30",
+      "zone": "back",
+      "zoneName": "Back Lawn",
+      "grass": "Kikuyu",
+      "mower": "Allett Stirling 43",
+      "heightMm": 40,
+      "notes": "3-pass cut, pass 2: Allett at 40mm (stepped down gradually - return to 32mm next mow)."
+    },
+    {
+      "id": "mow_1796018400000",
+      "date": "30/11/2026",
+      "dateISO": "2026-11-30",
+      "zone": "back",
+      "zoneName": "Back Lawn",
+      "grass": "Kikuyu",
+      "mower": "Honda HRN216",
+      "heightMm": 51,
+      "notes": "First mow in ~8-9 days (missed weekly mow - weather/work). 3-pass cut, pass 1: Honda setting 3 to remove bulk."
+    },
+    {
+      "id": "mow_1796005800000",
+      "date": "30/11/2026",
+      "dateISO": "2026-11-30",
+      "zone": "front",
+      "zoneName": "Front Lawn",
+      "grass": "Zoysia",
+      "mower": "Honda HRN216",
+      "heightMm": 39,
+      "notes": "Clean-up pass over the whole front (front lawn + both strips), Honda setting 2."
+    },
+    {
+      "id": "mow_1796004060000",
+      "date": "30/11/2026",
+      "dateISO": "2026-11-30",
+      "zone": "strip1",
+      "zoneName": "Front Nature Strip",
+      "grass": "Couch",
+      "mower": "Allett Stirling 43",
+      "heightMm": 30,
+      "notes": "First mow in ~8-9 days (missed weekly mow - weather/work). Raised from 27mm to 30mm, cut with the Zoysia."
+    },
+    {
+      "id": "mow_1796004000000",
+      "date": "30/11/2026",
+      "dateISO": "2026-11-30",
+      "zone": "front",
+      "zoneName": "Front Lawn",
+      "grass": "Zoysia",
+      "mower": "Allett Stirling 43",
+      "heightMm": 30,
+      "notes": "First mow in ~8-9 days (missed weekly mow - weather/work). Raised from 27mm to 30mm for the longer growth. Patches recovering after Tombstone 17/11; dry compacted centre still thin."
+    },
+    {
       "id": "mow_1796001300000",
       "date": "30/11/2026",
       "dateISO": "2026-11-30",

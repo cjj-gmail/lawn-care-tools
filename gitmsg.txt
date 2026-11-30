@@ -1,4 +1,7 @@
-Log 30/11 Front Left Strip mow (Ozito, 32mm)
+Log 30/11 front and back mows
+
+- mowing.json: front lawn + Front Nature Strip Allett at 30mm, Honda clean-up (39mm)
+  over the whole front; back 3-pass cut Honda 51mm -> Allett 40mm -> Honda 39mm clean-up
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_013XhvoDPo97CdDLUNeSCwTd
