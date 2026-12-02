@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "id": "water_1796243220000",
+      "date": "03/12/2026",
+      "dateISO": "2026-12-03",
+      "zones": [
+        "front",
+        "strip1",
+        "strip2"
+      ],
+      "zoneNames": "Front Lawn, Front Nature Strip, Front Left Strip",
+      "method": "LinkTap sprinkler - Eco cycle (5 min on / 5 min off)",
+      "durationMin": 45,
+      "amountL": 405,
+      "notes": "Top-up after the 6am run. Front total today 90 min / ~810 L (~11 mm over 71.95 m2) - deep soak before 37-39C heat and to move the 02/12 Hydramaxx into the soil."
+    },
+    {
       "id": "water_1796238060000",
       "date": "03/12/2026",
       "dateISO": "2026-12-03",
