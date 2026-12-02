@@ -1,4 +1,4 @@
-Log 03/12 morning watering (front 45 min, back 60 min)
+Log 03/12 front watering top-up (+45 min, ~11 mm total)
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_013XhvoDPo97CdDLUNeSCwTd
