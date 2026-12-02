@@ -1,7 +1,7 @@
-Log 30/11 front and back mows
+Log 02/12 Hydramaxx spot treatment on front dry centre
 
-- mowing.json: front lawn + Front Nature Strip Allett at 30mm, Honda clean-up (39mm)
-  over the whole front; back 3-pass cut Honda 51mm -> Allett 40mm -> Honda 39mm clean-up
+- applications.json: 180 mL Hydramaxx in ~3.5 buckets over forked dry patch (front Zoysia)
+- inventory.json: Hydramaxx deducted 0.18 L
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_013XhvoDPo97CdDLUNeSCwTd

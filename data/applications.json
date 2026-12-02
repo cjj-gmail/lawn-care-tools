@@ -1,6 +1,27 @@
 {
   "entries": [
     {
+      "id": "app_1796198400000",
+      "date": "02/12/2026",
+      "dateISO": "2026-12-02",
+      "taskId": "adhoc-2026-12-02-hydramaxx-dryspot",
+      "taskLabel": "Soil wetter: Hydramaxx spot treatment - front lawn dry centre (after forking)",
+      "taskType": "soil-wetter",
+      "zones": [
+        "front"
+      ],
+      "products": [
+        {
+          "name": "Hydramaxx",
+          "amount": 180,
+          "unit": "mL",
+          "deducted": true
+        }
+      ],
+      "inventoryDeducted": true,
+      "notes": "Dry, compacted, water-repellent centre of the Zoysia front lawn with bare pale soil spots. Forked/spiked first, then 180 mL Hydramaxx in ~3.5 buckets of water poured over the patch (evening, during heatwave). Rate was well above the 2.5 mL/m2 label rate for a patch of this size - watch for leaf scorch; no further Hydramaxx on this patch for 4-6 weeks. Watered in by 6am deep water 03/12."
+    },
+    {
       "id": "app_1794987000000",
       "date": "18/11/2026",
       "dateISO": "2026-11-18",

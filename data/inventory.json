@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-12-03",
   "totalProducts": 23,
   "products": [
     {
@@ -345,7 +345,7 @@
       "analysis": "Polymeric surfactant blend",
       "form": "Liquid concentrate",
       "unit": "L",
-      "qtyRemaining": 3.6496,
+      "qtyRemaining": 3.4696,
       "ratePer100sqm": "250-500 mL",
       "rateLow": 250,
       "rateHigh": 500,
