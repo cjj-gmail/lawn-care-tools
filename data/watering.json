@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "water_1796238060000",
+      "date": "03/12/2026",
+      "dateISO": "2026-12-03",
+      "zones": [
+        "back"
+      ],
+      "zoneNames": "Back Lawn",
+      "method": "LinkTap sprinkler - Eco cycle (5 min on / 5 min off)",
+      "durationMin": 60,
+      "amountL": 540,
+      "notes": "Morning deep water before a 37C day (~7.9 mm over 68.2 m2 at ~9 L/min)."
+    },
+    {
+      "id": "water_1796238000000",
+      "date": "03/12/2026",
+      "dateISO": "2026-12-03",
+      "zones": [
+        "front",
+        "strip1",
+        "strip2"
+      ],
+      "zoneNames": "Front Lawn, Front Nature Strip, Front Left Strip",
+      "method": "LinkTap sprinkler - Eco cycle (5 min on / 5 min off)",
+      "durationMin": 45,
+      "amountL": 405,
+      "notes": "Morning water before a 37C day (~5.6 mm over 71.95 m2 at ~9 L/min). Also waters in the 02/12 Hydramaxx spot treatment. Top-up recommended to reach ~10 mm."
+    },
+    {
       "id": "water_1795287660000",
       "date": "22/11/2026",
       "dateISO": "2026-11-22",
